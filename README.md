@@ -1,1 +1,1 @@
-The Future is now. I want to be apart of building/contributing to that new frontier. Tron Legacy help me begin to think about computers and networking. Understanding what happens under the hood, what is behind every click of the mouse, and background processes intrigues me. The more I have gotten into networking, learning the landscape and the adjacent fields, has humbled me to how vast this field is. 
+
